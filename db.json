@@ -7,7 +7,8 @@
       "rating": 9.3,
       "kind": "movie",
       "runtime": "2h 22m",
-      "hue": 210
+      "hue": 210,
+      "image": "/images/titles/t1.jpg"
     },
     {
       "id": "t2",
@@ -16,7 +17,8 @@
       "rating": 9.2,
       "kind": "movie",
       "runtime": "2h 55m",
-      "hue": 25
+      "hue": 25,
+      "image": "/images/titles/t2.jpg"
     },
     {
       "id": "t3",
@@ -25,7 +27,8 @@
       "rating": 9,
       "kind": "movie",
       "runtime": "2h 32m",
-      "hue": 230
+      "hue": 230,
+      "image": "/images/titles/t3.jpg"
     },
     {
       "id": "t4",
@@ -34,7 +37,8 @@
       "rating": 9.5,
       "kind": "tv",
       "runtime": "49m",
-      "hue": 120
+      "hue": 120,
+      "image": "/images/titles/t4.jpg"
     },
     {
       "id": "t5",
@@ -43,7 +47,8 @@
       "rating": 8.8,
       "kind": "movie",
       "runtime": "2h 28m",
-      "hue": 195
+      "hue": 195,
+      "image": "/images/titles/t5.jpg"
     },
     {
       "id": "t6",
@@ -52,7 +57,8 @@
       "rating": 8.7,
       "kind": "movie",
       "runtime": "2h 49m",
-      "hue": 260
+      "hue": 260,
+      "image": "/images/titles/t6.jpg"
     },
     {
       "id": "t7",
@@ -61,7 +67,13 @@
       "rating": 8.5,
       "kind": "movie",
       "runtime": "2h 46m",
-      "hue": 35
+      "hue": 35,
+      "image": "/images/titles/t7.jpg",
+      "trailer": {
+        "title": "Official Trailer",
+        "duration": "2:40",
+        "video": "/videos/t7.mp4"
+      }
     },
     {
       "id": "t8",
@@ -70,7 +82,8 @@
       "rating": 8.3,
       "kind": "movie",
       "runtime": "3h",
-      "hue": 15
+      "hue": 15,
+      "image": "/images/titles/t8.jpg"
     },
     {
       "id": "t9",
@@ -79,7 +92,13 @@
       "rating": 8.7,
       "kind": "tv",
       "runtime": "55m",
-      "hue": 175
+      "hue": 175,
+      "image": "/images/titles/t9.jpg",
+      "trailer": {
+        "title": "Official Trailer - Season 2",
+        "duration": "2:36",
+        "video": "/videos/t9.mp4"
+      }
     },
     {
       "id": "t10",
@@ -88,7 +107,13 @@
       "rating": 8.6,
       "kind": "tv",
       "runtime": "30m",
-      "hue": 5
+      "hue": 5,
+      "image": "/images/titles/t10.jpg",
+      "trailer": {
+        "title": "Season 5 - Teaser",
+        "duration": "0:30",
+        "video": "/videos/t10.mp4"
+      }
     },
     {
       "id": "t11",
@@ -97,7 +122,13 @@
       "rating": 8.6,
       "kind": "tv",
       "runtime": "59m",
-      "hue": 350
+      "hue": 350,
+      "image": "/images/titles/t11.jpg",
+      "trailer": {
+        "title": "Final Trailer",
+        "duration": "2:12",
+        "video": "/videos/t11.mp4"
+      }
     },
     {
       "id": "t12",
@@ -106,7 +137,13 @@
       "rating": 8.3,
       "kind": "tv",
       "runtime": "1h",
-      "hue": 90
+      "hue": 90,
+      "image": "/images/titles/t12.jpg",
+      "trailer": {
+        "title": "Trailer - Season 2",
+        "duration": "2:13",
+        "video": "/videos/t12.mp4"
+      }
     },
     {
       "id": "t13",
@@ -115,7 +152,8 @@
       "rating": 8.5,
       "kind": "movie",
       "runtime": "2h 12m",
-      "hue": 145
+      "hue": 145,
+      "image": "/images/titles/t13.jpg"
     },
     {
       "id": "t14",
@@ -124,7 +162,8 @@
       "rating": 8.5,
       "kind": "movie",
       "runtime": "1h 46m",
-      "hue": 45
+      "hue": 45,
+      "image": "/images/titles/t14.jpg"
     },
     {
       "id": "t15",
@@ -133,7 +172,13 @@
       "rating": 9,
       "kind": "tv",
       "runtime": "41m",
-      "hue": 290
+      "hue": 290,
+      "image": "/images/titles/t15.jpg",
+      "trailer": {
+        "title": "Official Trailer - Season 2",
+        "duration": "1:50",
+        "video": "/videos/t15.mp4"
+      }
     },
     {
       "id": "t16",
@@ -142,7 +187,8 @@
       "rating": 8.7,
       "kind": "tv",
       "runtime": "1h",
-      "hue": 130
+      "hue": 130,
+      "image": "/images/titles/t16.jpg"
     },
     {
       "id": "t17",
@@ -151,7 +197,8 @@
       "rating": 8.6,
       "kind": "movie",
       "runtime": "2h 20m",
-      "hue": 320
+      "hue": 320,
+      "image": "/images/titles/t17.jpg"
     },
     {
       "id": "t18",
@@ -160,7 +207,8 @@
       "rating": 8,
       "kind": "movie",
       "runtime": "2h 44m",
-      "hue": 200
+      "hue": 200,
+      "image": "/images/titles/t18.jpg"
     },
     {
       "id": "t19",
@@ -169,7 +217,8 @@
       "rating": 8.1,
       "kind": "movie",
       "runtime": "2h",
-      "hue": 20
+      "hue": 20,
+      "image": "/images/titles/t19.jpg"
     },
     {
       "id": "t20",
@@ -178,7 +227,8 @@
       "rating": 9.3,
       "kind": "tv",
       "runtime": "1h 5m",
-      "hue": 100
+      "hue": 100,
+      "image": "/images/titles/t20.jpg"
     },
     {
       "id": "t21",
@@ -187,7 +237,8 @@
       "rating": 7.8,
       "kind": "movie",
       "runtime": "1h 46m",
-      "hue": 330
+      "hue": 330,
+      "image": "/images/titles/t21.jpg"
     },
     {
       "id": "t22",
@@ -196,7 +247,8 @@
       "rating": 7.9,
       "kind": "movie",
       "runtime": "2h 13m",
-      "hue": 60
+      "hue": 60,
+      "image": "/images/titles/t22.jpg"
     },
     {
       "id": "t23",
@@ -205,7 +257,8 @@
       "rating": 8.9,
       "kind": "tv",
       "runtime": "1h",
-      "hue": 215
+      "hue": 215,
+      "image": "/images/titles/t23.jpg"
     },
     {
       "id": "t24",
@@ -214,7 +267,8 @@
       "rating": 7.8,
       "kind": "movie",
       "runtime": "2h 19m",
-      "hue": 280
+      "hue": 280,
+      "image": "/images/titles/t24.jpg"
     }
   ],
   "titleSections": [
@@ -228,7 +282,13 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "55m",
-          "hue": 175
+          "hue": 175,
+          "image": "/images/titles/t9.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "2:36",
+            "video": "/videos/t9.mp4"
+          }
         },
         {
           "id": "t7",
@@ -237,7 +297,13 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 46m",
-          "hue": 35
+          "hue": 35,
+          "image": "/images/titles/t7.jpg",
+          "trailer": {
+            "title": "Official Trailer",
+            "duration": "2:40",
+            "video": "/videos/t7.mp4"
+          }
         },
         {
           "id": "t11",
@@ -246,7 +312,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "59m",
-          "hue": 350
+          "hue": 350,
+          "image": "/images/titles/t11.jpg",
+          "trailer": {
+            "title": "Final Trailer",
+            "duration": "2:12",
+            "video": "/videos/t11.mp4"
+          }
         },
         {
           "id": "t10",
@@ -255,7 +327,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "30m",
-          "hue": 5
+          "hue": 5,
+          "image": "/images/titles/t10.jpg",
+          "trailer": {
+            "title": "Season 5 - Teaser",
+            "duration": "0:30",
+            "video": "/videos/t10.mp4"
+          }
         },
         {
           "id": "t8",
@@ -264,7 +342,8 @@
           "rating": 8.3,
           "kind": "movie",
           "runtime": "3h",
-          "hue": 15
+          "hue": 15,
+          "image": "/images/titles/t8.jpg"
         },
         {
           "id": "t12",
@@ -273,7 +352,13 @@
           "rating": 8.3,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 90
+          "hue": 90,
+          "image": "/images/titles/t12.jpg",
+          "trailer": {
+            "title": "Trailer - Season 2",
+            "duration": "2:13",
+            "video": "/videos/t12.mp4"
+          }
         },
         {
           "id": "t16",
@@ -282,7 +367,8 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 130
+          "hue": 130,
+          "image": "/images/titles/t16.jpg"
         },
         {
           "id": "t15",
@@ -291,7 +377,13 @@
           "rating": 9,
           "kind": "tv",
           "runtime": "41m",
-          "hue": 290
+          "hue": 290,
+          "image": "/images/titles/t15.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "1:50",
+            "video": "/videos/t15.mp4"
+          }
         },
         {
           "id": "t21",
@@ -300,7 +392,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 330
+          "hue": 330,
+          "image": "/images/titles/t21.jpg"
         }
       ]
     },
@@ -314,7 +407,8 @@
           "rating": 9,
           "kind": "movie",
           "runtime": "2h 32m",
-          "hue": 230
+          "hue": 230,
+          "image": "/images/titles/t3.jpg"
         },
         {
           "id": "t4",
@@ -323,7 +417,8 @@
           "rating": 9.5,
           "kind": "tv",
           "runtime": "49m",
-          "hue": 120
+          "hue": 120,
+          "image": "/images/titles/t4.jpg"
         },
         {
           "id": "t1",
@@ -332,7 +427,8 @@
           "rating": 9.3,
           "kind": "movie",
           "runtime": "2h 22m",
-          "hue": 210
+          "hue": 210,
+          "image": "/images/titles/t1.jpg"
         },
         {
           "id": "t23",
@@ -341,7 +437,8 @@
           "rating": 8.9,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 215
+          "hue": 215,
+          "image": "/images/titles/t23.jpg"
         },
         {
           "id": "t20",
@@ -350,7 +447,8 @@
           "rating": 9.3,
           "kind": "tv",
           "runtime": "1h 5m",
-          "hue": 100
+          "hue": 100,
+          "image": "/images/titles/t20.jpg"
         },
         {
           "id": "t2",
@@ -359,7 +457,8 @@
           "rating": 9.2,
           "kind": "movie",
           "runtime": "2h 55m",
-          "hue": 25
+          "hue": 25,
+          "image": "/images/titles/t2.jpg"
         },
         {
           "id": "t5",
@@ -368,7 +467,8 @@
           "rating": 8.8,
           "kind": "movie",
           "runtime": "2h 28m",
-          "hue": 195
+          "hue": 195,
+          "image": "/images/titles/t5.jpg"
         },
         {
           "id": "t6",
@@ -377,7 +477,8 @@
           "rating": 8.7,
           "kind": "movie",
           "runtime": "2h 49m",
-          "hue": 260
+          "hue": 260,
+          "image": "/images/titles/t6.jpg"
         },
         {
           "id": "t17",
@@ -386,7 +487,8 @@
           "rating": 8.6,
           "kind": "movie",
           "runtime": "2h 20m",
-          "hue": 320
+          "hue": 320,
+          "image": "/images/titles/t17.jpg"
         }
       ]
     },
@@ -400,7 +502,13 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 46m",
-          "hue": 35
+          "hue": 35,
+          "image": "/images/titles/t7.jpg",
+          "trailer": {
+            "title": "Official Trailer",
+            "duration": "2:40",
+            "video": "/videos/t7.mp4"
+          }
         },
         {
           "id": "t17",
@@ -409,7 +517,8 @@
           "rating": 8.6,
           "kind": "movie",
           "runtime": "2h 20m",
-          "hue": 320
+          "hue": 320,
+          "image": "/images/titles/t17.jpg"
         },
         {
           "id": "t18",
@@ -418,7 +527,8 @@
           "rating": 8,
           "kind": "movie",
           "runtime": "2h 44m",
-          "hue": 200
+          "hue": 200,
+          "image": "/images/titles/t18.jpg"
         },
         {
           "id": "t19",
@@ -427,7 +537,8 @@
           "rating": 8.1,
           "kind": "movie",
           "runtime": "2h",
-          "hue": 20
+          "hue": 20,
+          "image": "/images/titles/t19.jpg"
         },
         {
           "id": "t24",
@@ -436,7 +547,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "2h 19m",
-          "hue": 280
+          "hue": 280,
+          "image": "/images/titles/t24.jpg"
         },
         {
           "id": "t13",
@@ -445,7 +557,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 12m",
-          "hue": 145
+          "hue": 145,
+          "image": "/images/titles/t13.jpg"
         },
         {
           "id": "t14",
@@ -454,7 +567,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 45
+          "hue": 45,
+          "image": "/images/titles/t14.jpg"
         },
         {
           "id": "t22",
@@ -463,7 +577,8 @@
           "rating": 7.9,
           "kind": "movie",
           "runtime": "2h 13m",
-          "hue": 60
+          "hue": 60,
+          "image": "/images/titles/t22.jpg"
         }
       ]
     },
@@ -477,7 +592,8 @@
           "rating": 9.5,
           "kind": "tv",
           "runtime": "49m",
-          "hue": 120
+          "hue": 120,
+          "image": "/images/titles/t4.jpg"
         },
         {
           "id": "t20",
@@ -486,7 +602,8 @@
           "rating": 9.3,
           "kind": "tv",
           "runtime": "1h 5m",
-          "hue": 100
+          "hue": 100,
+          "image": "/images/titles/t20.jpg"
         },
         {
           "id": "t1",
@@ -495,7 +612,8 @@
           "rating": 9.3,
           "kind": "movie",
           "runtime": "2h 22m",
-          "hue": 210
+          "hue": 210,
+          "image": "/images/titles/t1.jpg"
         },
         {
           "id": "t2",
@@ -504,7 +622,8 @@
           "rating": 9.2,
           "kind": "movie",
           "runtime": "2h 55m",
-          "hue": 25
+          "hue": 25,
+          "image": "/images/titles/t2.jpg"
         },
         {
           "id": "t15",
@@ -513,7 +632,13 @@
           "rating": 9,
           "kind": "tv",
           "runtime": "41m",
-          "hue": 290
+          "hue": 290,
+          "image": "/images/titles/t15.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "1:50",
+            "video": "/videos/t15.mp4"
+          }
         },
         {
           "id": "t3",
@@ -522,7 +647,8 @@
           "rating": 9,
           "kind": "movie",
           "runtime": "2h 32m",
-          "hue": 230
+          "hue": 230,
+          "image": "/images/titles/t3.jpg"
         },
         {
           "id": "t23",
@@ -531,7 +657,8 @@
           "rating": 8.9,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 215
+          "hue": 215,
+          "image": "/images/titles/t23.jpg"
         },
         {
           "id": "t9",
@@ -540,7 +667,13 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "55m",
-          "hue": 175
+          "hue": 175,
+          "image": "/images/titles/t9.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "2:36",
+            "video": "/videos/t9.mp4"
+          }
         },
         {
           "id": "t11",
@@ -549,7 +682,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "59m",
-          "hue": 350
+          "hue": 350,
+          "image": "/images/titles/t11.jpg",
+          "trailer": {
+            "title": "Final Trailer",
+            "duration": "2:12",
+            "video": "/videos/t11.mp4"
+          }
         },
         {
           "id": "t6",
@@ -558,7 +697,8 @@
           "rating": 8.7,
           "kind": "movie",
           "runtime": "2h 49m",
-          "hue": 260
+          "hue": 260,
+          "image": "/images/titles/t6.jpg"
         }
       ]
     },
@@ -572,7 +712,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 12m",
-          "hue": 145
+          "hue": 145,
+          "image": "/images/titles/t13.jpg"
         },
         {
           "id": "t14",
@@ -581,7 +722,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 45
+          "hue": 45,
+          "image": "/images/titles/t14.jpg"
         },
         {
           "id": "t22",
@@ -590,7 +732,8 @@
           "rating": 7.9,
           "kind": "movie",
           "runtime": "2h 13m",
-          "hue": 60
+          "hue": 60,
+          "image": "/images/titles/t22.jpg"
         },
         {
           "id": "t21",
@@ -599,7 +742,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 330
+          "hue": 330,
+          "image": "/images/titles/t21.jpg"
         },
         {
           "id": "t24",
@@ -608,7 +752,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "2h 19m",
-          "hue": 280
+          "hue": 280,
+          "image": "/images/titles/t24.jpg"
         },
         {
           "id": "t18",
@@ -617,7 +762,8 @@
           "rating": 8,
           "kind": "movie",
           "runtime": "2h 44m",
-          "hue": 200
+          "hue": 200,
+          "image": "/images/titles/t18.jpg"
         },
         {
           "id": "t19",
@@ -626,7 +772,8 @@
           "rating": 8.1,
           "kind": "movie",
           "runtime": "2h",
-          "hue": 20
+          "hue": 20,
+          "image": "/images/titles/t19.jpg"
         },
         {
           "id": "t5",
@@ -635,7 +782,8 @@
           "rating": 8.8,
           "kind": "movie",
           "runtime": "2h 28m",
-          "hue": 195
+          "hue": 195,
+          "image": "/images/titles/t5.jpg"
         }
       ]
     },
@@ -649,7 +797,13 @@
           "rating": 8.3,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 90
+          "hue": 90,
+          "image": "/images/titles/t12.jpg",
+          "trailer": {
+            "title": "Trailer - Season 2",
+            "duration": "2:13",
+            "video": "/videos/t12.mp4"
+          }
         },
         {
           "id": "t10",
@@ -658,7 +812,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "30m",
-          "hue": 5
+          "hue": 5,
+          "image": "/images/titles/t10.jpg",
+          "trailer": {
+            "title": "Season 5 - Teaser",
+            "duration": "0:30",
+            "video": "/videos/t10.mp4"
+          }
         },
         {
           "id": "t9",
@@ -667,7 +827,13 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "55m",
-          "hue": 175
+          "hue": 175,
+          "image": "/images/titles/t9.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "2:36",
+            "video": "/videos/t9.mp4"
+          }
         },
         {
           "id": "t16",
@@ -676,7 +842,8 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 130
+          "hue": 130,
+          "image": "/images/titles/t16.jpg"
         },
         {
           "id": "t11",
@@ -685,7 +852,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "59m",
-          "hue": 350
+          "hue": 350,
+          "image": "/images/titles/t11.jpg",
+          "trailer": {
+            "title": "Final Trailer",
+            "duration": "2:12",
+            "video": "/videos/t11.mp4"
+          }
         },
         {
           "id": "t23",
@@ -694,7 +867,8 @@
           "rating": 8.9,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 215
+          "hue": 215,
+          "image": "/images/titles/t23.jpg"
         },
         {
           "id": "t15",
@@ -703,7 +877,13 @@
           "rating": 9,
           "kind": "tv",
           "runtime": "41m",
-          "hue": 290
+          "hue": 290,
+          "image": "/images/titles/t15.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "1:50",
+            "video": "/videos/t15.mp4"
+          }
         },
         {
           "id": "t20",
@@ -712,7 +892,8 @@
           "rating": 9.3,
           "kind": "tv",
           "runtime": "1h 5m",
-          "hue": 100
+          "hue": 100,
+          "image": "/images/titles/t20.jpg"
         }
       ]
     },
@@ -726,7 +907,13 @@
           "rating": 9,
           "kind": "tv",
           "runtime": "41m",
-          "hue": 290
+          "hue": 290,
+          "image": "/images/titles/t15.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "1:50",
+            "video": "/videos/t15.mp4"
+          }
         },
         {
           "id": "t8",
@@ -735,7 +922,8 @@
           "rating": 8.3,
           "kind": "movie",
           "runtime": "3h",
-          "hue": 15
+          "hue": 15,
+          "image": "/images/titles/t8.jpg"
         },
         {
           "id": "t13",
@@ -744,7 +932,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 12m",
-          "hue": 145
+          "hue": 145,
+          "image": "/images/titles/t13.jpg"
         },
         {
           "id": "t17",
@@ -753,7 +942,8 @@
           "rating": 8.6,
           "kind": "movie",
           "runtime": "2h 20m",
-          "hue": 320
+          "hue": 320,
+          "image": "/images/titles/t17.jpg"
         },
         {
           "id": "t5",
@@ -762,7 +952,8 @@
           "rating": 8.8,
           "kind": "movie",
           "runtime": "2h 28m",
-          "hue": 195
+          "hue": 195,
+          "image": "/images/titles/t5.jpg"
         },
         {
           "id": "t6",
@@ -771,7 +962,8 @@
           "rating": 8.7,
           "kind": "movie",
           "runtime": "2h 49m",
-          "hue": 260
+          "hue": 260,
+          "image": "/images/titles/t6.jpg"
         },
         {
           "id": "t19",
@@ -780,7 +972,8 @@
           "rating": 8.1,
           "kind": "movie",
           "runtime": "2h",
-          "hue": 20
+          "hue": 20,
+          "image": "/images/titles/t19.jpg"
         },
         {
           "id": "t3",
@@ -789,7 +982,8 @@
           "rating": 9,
           "kind": "movie",
           "runtime": "2h 32m",
-          "hue": 230
+          "hue": 230,
+          "image": "/images/titles/t3.jpg"
         }
       ]
     },
@@ -803,7 +997,13 @@
           "rating": 8.3,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 90
+          "hue": 90,
+          "image": "/images/titles/t12.jpg",
+          "trailer": {
+            "title": "Trailer - Season 2",
+            "duration": "2:13",
+            "video": "/videos/t12.mp4"
+          }
         },
         {
           "id": "t14",
@@ -812,7 +1012,8 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 45
+          "hue": 45,
+          "image": "/images/titles/t14.jpg"
         },
         {
           "id": "t22",
@@ -821,7 +1022,8 @@
           "rating": 7.9,
           "kind": "movie",
           "runtime": "2h 13m",
-          "hue": 60
+          "hue": 60,
+          "image": "/images/titles/t22.jpg"
         },
         {
           "id": "t18",
@@ -830,7 +1032,8 @@
           "rating": 8,
           "kind": "movie",
           "runtime": "2h 44m",
-          "hue": 200
+          "hue": 200,
+          "image": "/images/titles/t18.jpg"
         },
         {
           "id": "t1",
@@ -839,7 +1042,8 @@
           "rating": 9.3,
           "kind": "movie",
           "runtime": "2h 22m",
-          "hue": 210
+          "hue": 210,
+          "image": "/images/titles/t1.jpg"
         },
         {
           "id": "t2",
@@ -848,7 +1052,8 @@
           "rating": 9.2,
           "kind": "movie",
           "runtime": "2h 55m",
-          "hue": 25
+          "hue": 25,
+          "image": "/images/titles/t2.jpg"
         },
         {
           "id": "t21",
@@ -857,7 +1062,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "1h 46m",
-          "hue": 330
+          "hue": 330,
+          "image": "/images/titles/t21.jpg"
         },
         {
           "id": "t24",
@@ -866,7 +1072,8 @@
           "rating": 7.8,
           "kind": "movie",
           "runtime": "2h 19m",
-          "hue": 280
+          "hue": 280,
+          "image": "/images/titles/t24.jpg"
         }
       ]
     },
@@ -880,7 +1087,8 @@
           "rating": 8.9,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 215
+          "hue": 215,
+          "image": "/images/titles/t23.jpg"
         },
         {
           "id": "t4",
@@ -889,7 +1097,8 @@
           "rating": 9.5,
           "kind": "tv",
           "runtime": "49m",
-          "hue": 120
+          "hue": 120,
+          "image": "/images/titles/t4.jpg"
         },
         {
           "id": "t16",
@@ -898,7 +1107,8 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "1h",
-          "hue": 130
+          "hue": 130,
+          "image": "/images/titles/t16.jpg"
         },
         {
           "id": "t20",
@@ -907,7 +1117,8 @@
           "rating": 9.3,
           "kind": "tv",
           "runtime": "1h 5m",
-          "hue": 100
+          "hue": 100,
+          "image": "/images/titles/t20.jpg"
         },
         {
           "id": "t3",
@@ -916,7 +1127,8 @@
           "rating": 9,
           "kind": "movie",
           "runtime": "2h 32m",
-          "hue": 230
+          "hue": 230,
+          "image": "/images/titles/t3.jpg"
         },
         {
           "id": "t7",
@@ -925,7 +1137,13 @@
           "rating": 8.5,
           "kind": "movie",
           "runtime": "2h 46m",
-          "hue": 35
+          "hue": 35,
+          "image": "/images/titles/t7.jpg",
+          "trailer": {
+            "title": "Official Trailer",
+            "duration": "2:40",
+            "video": "/videos/t7.mp4"
+          }
         },
         {
           "id": "t11",
@@ -934,7 +1152,13 @@
           "rating": 8.6,
           "kind": "tv",
           "runtime": "59m",
-          "hue": 350
+          "hue": 350,
+          "image": "/images/titles/t11.jpg",
+          "trailer": {
+            "title": "Final Trailer",
+            "duration": "2:12",
+            "video": "/videos/t11.mp4"
+          }
         },
         {
           "id": "t9",
@@ -943,7 +1167,13 @@
           "rating": 8.7,
           "kind": "tv",
           "runtime": "55m",
-          "hue": 175
+          "hue": 175,
+          "image": "/images/titles/t9.jpg",
+          "trailer": {
+            "title": "Official Trailer - Season 2",
+            "duration": "2:36",
+            "video": "/videos/t9.mp4"
+          }
         }
       ]
     }
@@ -953,43 +1183,55 @@
       "id": "h1",
       "title": "Dune: Part Two",
       "tagline": "Official Trailer",
-      "duration": "2:35",
-      "hue": 35
+      "duration": "2:40",
+      "hue": 35,
+      "image": "/images/hero/h1.jpg",
+      "video": "/videos/t7.mp4"
     },
     {
       "id": "h2",
       "title": "Severance",
-      "tagline": "Season 2 Announcement",
-      "duration": "1:48",
-      "hue": 175
+      "tagline": "Official Trailer - Season 2",
+      "duration": "2:36",
+      "hue": 175,
+      "image": "/images/hero/h2.jpg",
+      "video": "/videos/t9.mp4"
     },
     {
       "id": "h3",
       "title": "Fallout",
-      "tagline": "Behind the Scenes",
-      "duration": "3:12",
-      "hue": 90
+      "tagline": "Trailer - Season 2",
+      "duration": "2:13",
+      "hue": 90,
+      "image": "/images/hero/h3.jpg",
+      "video": "/videos/t12.mp4"
     },
     {
       "id": "h4",
       "title": "Shōgun",
-      "tagline": "Official Trailer",
-      "duration": "2:10",
-      "hue": 350
+      "tagline": "Final Trailer",
+      "duration": "2:12",
+      "hue": 350,
+      "image": "/images/hero/h4.jpg",
+      "video": "/videos/t11.mp4"
     },
     {
       "id": "h5",
       "title": "The Bear",
-      "tagline": "Season 3 Teaser",
-      "duration": "1:05",
-      "hue": 5
+      "tagline": "Season 5 - Teaser",
+      "duration": "0:30",
+      "hue": 5,
+      "image": "/images/hero/h5.jpg",
+      "video": "/videos/t10.mp4"
     },
     {
       "id": "h6",
       "title": "Arcane",
-      "tagline": "The Final Act",
-      "duration": "2:44",
-      "hue": 290
+      "tagline": "Official Trailer - Season 2",
+      "duration": "1:50",
+      "hue": 290,
+      "image": "/images/hero/h6.jpg",
+      "video": "/videos/t15.mp4"
     }
   ],
   "featuredToday": [
@@ -997,19 +1239,22 @@
       "id": "f1",
       "title": "Best Movies of the Year So Far",
       "subtitle": "See the list",
-      "hue": 215
+      "hue": 215,
+      "image": "/images/featured/f1.jpg"
     },
     {
       "id": "f2",
       "title": "Streaming Picks: What to Watch This Week",
       "subtitle": "See the picks",
-      "hue": 130
+      "hue": 130,
+      "image": "/images/featured/f2.jpg"
     },
     {
       "id": "f3",
       "title": "Meet the Stars Behind the Season’s Biggest Shows",
       "subtitle": "See the gallery",
-      "hue": 330
+      "hue": 330,
+      "image": "/images/featured/f3.jpg"
     }
   ],
   "bornToday": [
@@ -1018,42 +1263,48 @@
       "name": "Jonah Hill",
       "role": "Actor",
       "age": 43,
-      "hue": 20
+      "hue": 20,
+      "image": "/images/people/p1.jpg"
     },
     {
       "id": "p2",
       "name": "Jenny Agutter",
       "role": "Actress",
       "age": 74,
-      "hue": 280
+      "hue": 280,
+      "image": "/images/people/p2.jpg"
     },
     {
       "id": "p3",
       "name": "Blanca Soto",
       "role": "Actress",
       "age": 44,
-      "hue": 340
+      "hue": 340,
+      "image": "/images/people/p3.jpg"
     },
     {
       "id": "p4",
       "name": "Todd Bridges",
       "role": "Actor",
       "age": 61,
-      "hue": 160
+      "hue": 160,
+      "image": "/images/people/p4.jpg"
     },
     {
       "id": "p5",
       "name": "Nicole Ari Parker",
       "role": "Actress",
       "age": 56,
-      "hue": 50
+      "hue": 50,
+      "image": "/images/people/p5.jpg"
     },
     {
       "id": "p6",
       "name": "Sam Elliott",
       "role": "Actor",
       "age": 82,
-      "hue": 200
+      "hue": 200,
+      "image": "/images/people/p6.jpg"
     }
   ],
   "news": [
@@ -1062,35 +1313,40 @@
       "headline": "Box office: Sci-fi sequel dominates a crowded holiday weekend",
       "source": "Variety",
       "time": "2 hours ago",
-      "hue": 35
+      "hue": 35,
+      "image": "/images/news/n1.jpg"
     },
     {
       "id": "n2",
       "headline": "Fan-favorite drama confirms its final season premiere date",
       "source": "Deadline",
       "time": "5 hours ago",
-      "hue": 215
+      "hue": 215,
+      "image": "/images/news/n2.jpg"
     },
     {
       "id": "n3",
       "headline": "First look: the cast of the most anticipated limited series of the year",
       "source": "THR",
       "time": "9 hours ago",
-      "hue": 330
+      "hue": 330,
+      "image": "/images/news/n3.jpg"
     },
     {
       "id": "n4",
       "headline": "Festival lineup announced with world premieres from award-winning directors",
       "source": "IndieWire",
       "time": "1 day ago",
-      "hue": 130
+      "hue": 130,
+      "image": "/images/news/n4.jpg"
     },
     {
       "id": "n5",
       "headline": "Streaming charts: the shows everyone is binge-watching right now",
       "source": "CineDB",
       "time": "1 day ago",
-      "hue": 280
+      "hue": 280,
+      "image": "/images/news/n5.jpg"
     }
   ]
 }

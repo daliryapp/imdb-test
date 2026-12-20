@@ -1,5 +1,11 @@
 export type TitleKind = 'movie' | 'tv';
 
+export interface ITitleTrailer {
+    title: string;
+    duration: string;
+    video: string;
+}
+
 export interface ITitle {
     id: string;
     title: string;
@@ -8,6 +14,9 @@ export interface ITitle {
     kind: TitleKind;
     runtime: string;
     hue: number;
+    image: string;
+    /** Only titles featured in the hero trailer carousel ship a local trailer video. */
+    trailer?: ITitleTrailer;
 }
 
 export interface IHeroSlide {
@@ -16,6 +25,8 @@ export interface IHeroSlide {
     tagline: string;
     duration: string;
     hue: number;
+    image: string;
+    video: string;
 }
 
 export interface IFeaturedCard {
@@ -23,6 +34,7 @@ export interface IFeaturedCard {
     title: string;
     subtitle: string;
     hue: number;
+    image: string;
 }
 
 export interface IPerson {
@@ -31,6 +43,7 @@ export interface IPerson {
     role: string;
     age: number;
     hue: number;
+    image: string;
 }
 
 export interface INewsItem {
@@ -39,6 +52,7 @@ export interface INewsItem {
     source: string;
     time: string;
     hue: number;
+    image: string;
 }
 
 export type TitleSection =

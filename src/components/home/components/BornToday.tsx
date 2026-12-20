@@ -1,5 +1,4 @@
 import { Link } from 'react-router';
-import Icon from '@/components/ui/Icon';
 import ScrollRow from '@/components/ui/ScrollRow';
 import SectionHeading from '@/components/ui/SectionHeading';
 import { useGetBornToday } from '@/services/api/features/titles';
@@ -18,12 +17,15 @@ const BornToday = () => {
                         to={`/find?q=${encodeURIComponent(person.name)}`}
                         className="group flex w-36 shrink-0 snap-start flex-col items-center gap-2 text-center sm:w-40"
                     >
-                        <span
-                            className="flex h-32 w-32 items-center justify-center rounded-full ring-2 ring-transparent transition group-hover:ring-accent sm:h-36 sm:w-36"
-                            style={{ background: `linear-gradient(150deg, hsl(${person.hue} 55% 40%), hsl(${(person.hue + 60) % 360} 60% 15%))` }}
-                        >
-                            <Icon name="person" size={64} className="text-white/60" />
-                        </span>
+                        <img
+                            src={person.image}
+                            alt={person.name}
+                            loading="lazy"
+                            decoding="async"
+                            width={144}
+                            height={144}
+                            className="h-32 w-32 rounded-full object-cover ring-2 ring-transparent transition group-hover:ring-accent sm:h-36 sm:w-36"
+                        />
                         <span className="text-base font-medium group-hover:underline">{person.name}</span>
                         <span className="text-sm text-muted">{person.age} · {person.role}</span>
                     </Link>

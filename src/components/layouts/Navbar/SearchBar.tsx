@@ -85,7 +85,7 @@ const SearchBar = () => {
                     {suggestions.map((item) => (
                         <li key={item.id}>
                             <Link to={`/find?q=${encodeURIComponent(item.title)}`} onClick={() => setFocused(false)} className="flex items-center gap-3 px-4 py-2 hover:bg-white/10">
-                                <span className="h-12 w-8 shrink-0 rounded-sm" style={{ background: `hsl(${item.hue} 55% 35%)` }} />
+                                <img src={item.image} alt="" loading="lazy" width={32} height={48} className="h-12 w-8 shrink-0 rounded-sm object-cover" />
                                 <span>
                                     <span className="block text-sm font-medium">{item.title}</span>
                                     <span className="block text-xs text-muted">{item.year} · {item.kind === 'tv' ? 'TV Series' : 'Movie'}</span>
