@@ -1,0 +1,1096 @@
+{
+  "titles": [
+    {
+      "id": "t1",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "rating": 9.3,
+      "kind": "movie",
+      "runtime": "2h 22m",
+      "hue": 210
+    },
+    {
+      "id": "t2",
+      "title": "The Godfather",
+      "year": 1972,
+      "rating": 9.2,
+      "kind": "movie",
+      "runtime": "2h 55m",
+      "hue": 25
+    },
+    {
+      "id": "t3",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "rating": 9,
+      "kind": "movie",
+      "runtime": "2h 32m",
+      "hue": 230
+    },
+    {
+      "id": "t4",
+      "title": "Breaking Bad",
+      "year": 2008,
+      "rating": 9.5,
+      "kind": "tv",
+      "runtime": "49m",
+      "hue": 120
+    },
+    {
+      "id": "t5",
+      "title": "Inception",
+      "year": 2010,
+      "rating": 8.8,
+      "kind": "movie",
+      "runtime": "2h 28m",
+      "hue": 195
+    },
+    {
+      "id": "t6",
+      "title": "Interstellar",
+      "year": 2014,
+      "rating": 8.7,
+      "kind": "movie",
+      "runtime": "2h 49m",
+      "hue": 260
+    },
+    {
+      "id": "t7",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "rating": 8.5,
+      "kind": "movie",
+      "runtime": "2h 46m",
+      "hue": 35
+    },
+    {
+      "id": "t8",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "rating": 8.3,
+      "kind": "movie",
+      "runtime": "3h",
+      "hue": 15
+    },
+    {
+      "id": "t9",
+      "title": "Severance",
+      "year": 2022,
+      "rating": 8.7,
+      "kind": "tv",
+      "runtime": "55m",
+      "hue": 175
+    },
+    {
+      "id": "t10",
+      "title": "The Bear",
+      "year": 2022,
+      "rating": 8.6,
+      "kind": "tv",
+      "runtime": "30m",
+      "hue": 5
+    },
+    {
+      "id": "t11",
+      "title": "Shōgun",
+      "year": 2024,
+      "rating": 8.6,
+      "kind": "tv",
+      "runtime": "59m",
+      "hue": 350
+    },
+    {
+      "id": "t12",
+      "title": "Fallout",
+      "year": 2024,
+      "rating": 8.3,
+      "kind": "tv",
+      "runtime": "1h",
+      "hue": 90
+    },
+    {
+      "id": "t13",
+      "title": "Parasite",
+      "year": 2019,
+      "rating": 8.5,
+      "kind": "movie",
+      "runtime": "2h 12m",
+      "hue": 145
+    },
+    {
+      "id": "t14",
+      "title": "Whiplash",
+      "year": 2014,
+      "rating": 8.5,
+      "kind": "movie",
+      "runtime": "1h 46m",
+      "hue": 45
+    },
+    {
+      "id": "t15",
+      "title": "Arcane",
+      "year": 2021,
+      "rating": 9,
+      "kind": "tv",
+      "runtime": "41m",
+      "hue": 290
+    },
+    {
+      "id": "t16",
+      "title": "The Last of Us",
+      "year": 2023,
+      "rating": 8.7,
+      "kind": "tv",
+      "runtime": "1h",
+      "hue": 130
+    },
+    {
+      "id": "t17",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023,
+      "rating": 8.6,
+      "kind": "movie",
+      "runtime": "2h 20m",
+      "hue": 320
+    },
+    {
+      "id": "t18",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "rating": 8,
+      "kind": "movie",
+      "runtime": "2h 44m",
+      "hue": 200
+    },
+    {
+      "id": "t19",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "rating": 8.1,
+      "kind": "movie",
+      "runtime": "2h",
+      "hue": 20
+    },
+    {
+      "id": "t20",
+      "title": "Chernobyl",
+      "year": 2019,
+      "rating": 9.3,
+      "kind": "tv",
+      "runtime": "1h 5m",
+      "hue": 100
+    },
+    {
+      "id": "t21",
+      "title": "Past Lives",
+      "year": 2023,
+      "rating": 7.8,
+      "kind": "movie",
+      "runtime": "1h 46m",
+      "hue": 330
+    },
+    {
+      "id": "t22",
+      "title": "The Holdovers",
+      "year": 2023,
+      "rating": 7.9,
+      "kind": "movie",
+      "runtime": "2h 13m",
+      "hue": 60
+    },
+    {
+      "id": "t23",
+      "title": "Succession",
+      "year": 2018,
+      "rating": 8.9,
+      "kind": "tv",
+      "runtime": "1h",
+      "hue": 215
+    },
+    {
+      "id": "t24",
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "rating": 7.8,
+      "kind": "movie",
+      "runtime": "2h 19m",
+      "hue": 280
+    }
+  ],
+  "titleSections": [
+    {
+      "id": "top-picks",
+      "items": [
+        {
+          "id": "t9",
+          "title": "Severance",
+          "year": 2022,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "55m",
+          "hue": 175
+        },
+        {
+          "id": "t7",
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 46m",
+          "hue": 35
+        },
+        {
+          "id": "t11",
+          "title": "Shōgun",
+          "year": 2024,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "59m",
+          "hue": 350
+        },
+        {
+          "id": "t10",
+          "title": "The Bear",
+          "year": 2022,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "30m",
+          "hue": 5
+        },
+        {
+          "id": "t8",
+          "title": "Oppenheimer",
+          "year": 2023,
+          "rating": 8.3,
+          "kind": "movie",
+          "runtime": "3h",
+          "hue": 15
+        },
+        {
+          "id": "t12",
+          "title": "Fallout",
+          "year": 2024,
+          "rating": 8.3,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 90
+        },
+        {
+          "id": "t16",
+          "title": "The Last of Us",
+          "year": 2023,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 130
+        },
+        {
+          "id": "t15",
+          "title": "Arcane",
+          "year": 2021,
+          "rating": 9,
+          "kind": "tv",
+          "runtime": "41m",
+          "hue": 290
+        },
+        {
+          "id": "t21",
+          "title": "Past Lives",
+          "year": 2023,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 330
+        }
+      ]
+    },
+    {
+      "id": "fan-favorites",
+      "items": [
+        {
+          "id": "t3",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "rating": 9,
+          "kind": "movie",
+          "runtime": "2h 32m",
+          "hue": 230
+        },
+        {
+          "id": "t4",
+          "title": "Breaking Bad",
+          "year": 2008,
+          "rating": 9.5,
+          "kind": "tv",
+          "runtime": "49m",
+          "hue": 120
+        },
+        {
+          "id": "t1",
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "rating": 9.3,
+          "kind": "movie",
+          "runtime": "2h 22m",
+          "hue": 210
+        },
+        {
+          "id": "t23",
+          "title": "Succession",
+          "year": 2018,
+          "rating": 8.9,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 215
+        },
+        {
+          "id": "t20",
+          "title": "Chernobyl",
+          "year": 2019,
+          "rating": 9.3,
+          "kind": "tv",
+          "runtime": "1h 5m",
+          "hue": 100
+        },
+        {
+          "id": "t2",
+          "title": "The Godfather",
+          "year": 1972,
+          "rating": 9.2,
+          "kind": "movie",
+          "runtime": "2h 55m",
+          "hue": 25
+        },
+        {
+          "id": "t5",
+          "title": "Inception",
+          "year": 2010,
+          "rating": 8.8,
+          "kind": "movie",
+          "runtime": "2h 28m",
+          "hue": 195
+        },
+        {
+          "id": "t6",
+          "title": "Interstellar",
+          "year": 2014,
+          "rating": 8.7,
+          "kind": "movie",
+          "runtime": "2h 49m",
+          "hue": 260
+        },
+        {
+          "id": "t17",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "rating": 8.6,
+          "kind": "movie",
+          "runtime": "2h 20m",
+          "hue": 320
+        }
+      ]
+    },
+    {
+      "id": "in-theaters",
+      "items": [
+        {
+          "id": "t7",
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 46m",
+          "hue": 35
+        },
+        {
+          "id": "t17",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "rating": 8.6,
+          "kind": "movie",
+          "runtime": "2h 20m",
+          "hue": 320
+        },
+        {
+          "id": "t18",
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "rating": 8,
+          "kind": "movie",
+          "runtime": "2h 44m",
+          "hue": 200
+        },
+        {
+          "id": "t19",
+          "title": "Mad Max: Fury Road",
+          "year": 2015,
+          "rating": 8.1,
+          "kind": "movie",
+          "runtime": "2h",
+          "hue": 20
+        },
+        {
+          "id": "t24",
+          "title": "Everything Everywhere All at Once",
+          "year": 2022,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "2h 19m",
+          "hue": 280
+        },
+        {
+          "id": "t13",
+          "title": "Parasite",
+          "year": 2019,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 12m",
+          "hue": 145
+        },
+        {
+          "id": "t14",
+          "title": "Whiplash",
+          "year": 2014,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 45
+        },
+        {
+          "id": "t22",
+          "title": "The Holdovers",
+          "year": 2023,
+          "rating": 7.9,
+          "kind": "movie",
+          "runtime": "2h 13m",
+          "hue": 60
+        }
+      ]
+    },
+    {
+      "id": "top-10",
+      "items": [
+        {
+          "id": "t4",
+          "title": "Breaking Bad",
+          "year": 2008,
+          "rating": 9.5,
+          "kind": "tv",
+          "runtime": "49m",
+          "hue": 120
+        },
+        {
+          "id": "t20",
+          "title": "Chernobyl",
+          "year": 2019,
+          "rating": 9.3,
+          "kind": "tv",
+          "runtime": "1h 5m",
+          "hue": 100
+        },
+        {
+          "id": "t1",
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "rating": 9.3,
+          "kind": "movie",
+          "runtime": "2h 22m",
+          "hue": 210
+        },
+        {
+          "id": "t2",
+          "title": "The Godfather",
+          "year": 1972,
+          "rating": 9.2,
+          "kind": "movie",
+          "runtime": "2h 55m",
+          "hue": 25
+        },
+        {
+          "id": "t15",
+          "title": "Arcane",
+          "year": 2021,
+          "rating": 9,
+          "kind": "tv",
+          "runtime": "41m",
+          "hue": 290
+        },
+        {
+          "id": "t3",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "rating": 9,
+          "kind": "movie",
+          "runtime": "2h 32m",
+          "hue": 230
+        },
+        {
+          "id": "t23",
+          "title": "Succession",
+          "year": 2018,
+          "rating": 8.9,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 215
+        },
+        {
+          "id": "t9",
+          "title": "Severance",
+          "year": 2022,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "55m",
+          "hue": 175
+        },
+        {
+          "id": "t11",
+          "title": "Shōgun",
+          "year": 2024,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "59m",
+          "hue": 350
+        },
+        {
+          "id": "t6",
+          "title": "Interstellar",
+          "year": 2014,
+          "rating": 8.7,
+          "kind": "movie",
+          "runtime": "2h 49m",
+          "hue": 260
+        }
+      ]
+    },
+    {
+      "id": "editors-picks",
+      "items": [
+        {
+          "id": "t13",
+          "title": "Parasite",
+          "year": 2019,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 12m",
+          "hue": 145
+        },
+        {
+          "id": "t14",
+          "title": "Whiplash",
+          "year": 2014,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 45
+        },
+        {
+          "id": "t22",
+          "title": "The Holdovers",
+          "year": 2023,
+          "rating": 7.9,
+          "kind": "movie",
+          "runtime": "2h 13m",
+          "hue": 60
+        },
+        {
+          "id": "t21",
+          "title": "Past Lives",
+          "year": 2023,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 330
+        },
+        {
+          "id": "t24",
+          "title": "Everything Everywhere All at Once",
+          "year": 2022,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "2h 19m",
+          "hue": 280
+        },
+        {
+          "id": "t18",
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "rating": 8,
+          "kind": "movie",
+          "runtime": "2h 44m",
+          "hue": 200
+        },
+        {
+          "id": "t19",
+          "title": "Mad Max: Fury Road",
+          "year": 2015,
+          "rating": 8.1,
+          "kind": "movie",
+          "runtime": "2h",
+          "hue": 20
+        },
+        {
+          "id": "t5",
+          "title": "Inception",
+          "year": 2010,
+          "rating": 8.8,
+          "kind": "movie",
+          "runtime": "2h 28m",
+          "hue": 195
+        }
+      ]
+    },
+    {
+      "id": "streaming-popular",
+      "items": [
+        {
+          "id": "t12",
+          "title": "Fallout",
+          "year": 2024,
+          "rating": 8.3,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 90
+        },
+        {
+          "id": "t10",
+          "title": "The Bear",
+          "year": 2022,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "30m",
+          "hue": 5
+        },
+        {
+          "id": "t9",
+          "title": "Severance",
+          "year": 2022,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "55m",
+          "hue": 175
+        },
+        {
+          "id": "t16",
+          "title": "The Last of Us",
+          "year": 2023,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 130
+        },
+        {
+          "id": "t11",
+          "title": "Shōgun",
+          "year": 2024,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "59m",
+          "hue": 350
+        },
+        {
+          "id": "t23",
+          "title": "Succession",
+          "year": 2018,
+          "rating": 8.9,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 215
+        },
+        {
+          "id": "t15",
+          "title": "Arcane",
+          "year": 2021,
+          "rating": 9,
+          "kind": "tv",
+          "runtime": "41m",
+          "hue": 290
+        },
+        {
+          "id": "t20",
+          "title": "Chernobyl",
+          "year": 2019,
+          "rating": 9.3,
+          "kind": "tv",
+          "runtime": "1h 5m",
+          "hue": 100
+        }
+      ]
+    },
+    {
+      "id": "streaming-netflix",
+      "items": [
+        {
+          "id": "t15",
+          "title": "Arcane",
+          "year": 2021,
+          "rating": 9,
+          "kind": "tv",
+          "runtime": "41m",
+          "hue": 290
+        },
+        {
+          "id": "t8",
+          "title": "Oppenheimer",
+          "year": 2023,
+          "rating": 8.3,
+          "kind": "movie",
+          "runtime": "3h",
+          "hue": 15
+        },
+        {
+          "id": "t13",
+          "title": "Parasite",
+          "year": 2019,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 12m",
+          "hue": 145
+        },
+        {
+          "id": "t17",
+          "title": "Spider-Man: Across the Spider-Verse",
+          "year": 2023,
+          "rating": 8.6,
+          "kind": "movie",
+          "runtime": "2h 20m",
+          "hue": 320
+        },
+        {
+          "id": "t5",
+          "title": "Inception",
+          "year": 2010,
+          "rating": 8.8,
+          "kind": "movie",
+          "runtime": "2h 28m",
+          "hue": 195
+        },
+        {
+          "id": "t6",
+          "title": "Interstellar",
+          "year": 2014,
+          "rating": 8.7,
+          "kind": "movie",
+          "runtime": "2h 49m",
+          "hue": 260
+        },
+        {
+          "id": "t19",
+          "title": "Mad Max: Fury Road",
+          "year": 2015,
+          "rating": 8.1,
+          "kind": "movie",
+          "runtime": "2h",
+          "hue": 20
+        },
+        {
+          "id": "t3",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "rating": 9,
+          "kind": "movie",
+          "runtime": "2h 32m",
+          "hue": 230
+        }
+      ]
+    },
+    {
+      "id": "streaming-prime",
+      "items": [
+        {
+          "id": "t12",
+          "title": "Fallout",
+          "year": 2024,
+          "rating": 8.3,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 90
+        },
+        {
+          "id": "t14",
+          "title": "Whiplash",
+          "year": 2014,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 45
+        },
+        {
+          "id": "t22",
+          "title": "The Holdovers",
+          "year": 2023,
+          "rating": 7.9,
+          "kind": "movie",
+          "runtime": "2h 13m",
+          "hue": 60
+        },
+        {
+          "id": "t18",
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "rating": 8,
+          "kind": "movie",
+          "runtime": "2h 44m",
+          "hue": 200
+        },
+        {
+          "id": "t1",
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "rating": 9.3,
+          "kind": "movie",
+          "runtime": "2h 22m",
+          "hue": 210
+        },
+        {
+          "id": "t2",
+          "title": "The Godfather",
+          "year": 1972,
+          "rating": 9.2,
+          "kind": "movie",
+          "runtime": "2h 55m",
+          "hue": 25
+        },
+        {
+          "id": "t21",
+          "title": "Past Lives",
+          "year": 2023,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "1h 46m",
+          "hue": 330
+        },
+        {
+          "id": "t24",
+          "title": "Everything Everywhere All at Once",
+          "year": 2022,
+          "rating": 7.8,
+          "kind": "movie",
+          "runtime": "2h 19m",
+          "hue": 280
+        }
+      ]
+    },
+    {
+      "id": "streaming-max",
+      "items": [
+        {
+          "id": "t23",
+          "title": "Succession",
+          "year": 2018,
+          "rating": 8.9,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 215
+        },
+        {
+          "id": "t4",
+          "title": "Breaking Bad",
+          "year": 2008,
+          "rating": 9.5,
+          "kind": "tv",
+          "runtime": "49m",
+          "hue": 120
+        },
+        {
+          "id": "t16",
+          "title": "The Last of Us",
+          "year": 2023,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "1h",
+          "hue": 130
+        },
+        {
+          "id": "t20",
+          "title": "Chernobyl",
+          "year": 2019,
+          "rating": 9.3,
+          "kind": "tv",
+          "runtime": "1h 5m",
+          "hue": 100
+        },
+        {
+          "id": "t3",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "rating": 9,
+          "kind": "movie",
+          "runtime": "2h 32m",
+          "hue": 230
+        },
+        {
+          "id": "t7",
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "rating": 8.5,
+          "kind": "movie",
+          "runtime": "2h 46m",
+          "hue": 35
+        },
+        {
+          "id": "t11",
+          "title": "Shōgun",
+          "year": 2024,
+          "rating": 8.6,
+          "kind": "tv",
+          "runtime": "59m",
+          "hue": 350
+        },
+        {
+          "id": "t9",
+          "title": "Severance",
+          "year": 2022,
+          "rating": 8.7,
+          "kind": "tv",
+          "runtime": "55m",
+          "hue": 175
+        }
+      ]
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": "h1",
+      "title": "Dune: Part Two",
+      "tagline": "Official Trailer",
+      "duration": "2:35",
+      "hue": 35
+    },
+    {
+      "id": "h2",
+      "title": "Severance",
+      "tagline": "Season 2 Announcement",
+      "duration": "1:48",
+      "hue": 175
+    },
+    {
+      "id": "h3",
+      "title": "Fallout",
+      "tagline": "Behind the Scenes",
+      "duration": "3:12",
+      "hue": 90
+    },
+    {
+      "id": "h4",
+      "title": "Shōgun",
+      "tagline": "Official Trailer",
+      "duration": "2:10",
+      "hue": 350
+    },
+    {
+      "id": "h5",
+      "title": "The Bear",
+      "tagline": "Season 3 Teaser",
+      "duration": "1:05",
+      "hue": 5
+    },
+    {
+      "id": "h6",
+      "title": "Arcane",
+      "tagline": "The Final Act",
+      "duration": "2:44",
+      "hue": 290
+    }
+  ],
+  "featuredToday": [
+    {
+      "id": "f1",
+      "title": "Best Movies of the Year So Far",
+      "subtitle": "See the list",
+      "hue": 215
+    },
+    {
+      "id": "f2",
+      "title": "Streaming Picks: What to Watch This Week",
+      "subtitle": "See the picks",
+      "hue": 130
+    },
+    {
+      "id": "f3",
+      "title": "Meet the Stars Behind the Season’s Biggest Shows",
+      "subtitle": "See the gallery",
+      "hue": 330
+    }
+  ],
+  "bornToday": [
+    {
+      "id": "p1",
+      "name": "Jonah Hill",
+      "role": "Actor",
+      "age": 43,
+      "hue": 20
+    },
+    {
+      "id": "p2",
+      "name": "Jenny Agutter",
+      "role": "Actress",
+      "age": 74,
+      "hue": 280
+    },
+    {
+      "id": "p3",
+      "name": "Blanca Soto",
+      "role": "Actress",
+      "age": 44,
+      "hue": 340
+    },
+    {
+      "id": "p4",
+      "name": "Todd Bridges",
+      "role": "Actor",
+      "age": 61,
+      "hue": 160
+    },
+    {
+      "id": "p5",
+      "name": "Nicole Ari Parker",
+      "role": "Actress",
+      "age": 56,
+      "hue": 50
+    },
+    {
+      "id": "p6",
+      "name": "Sam Elliott",
+      "role": "Actor",
+      "age": 82,
+      "hue": 200
+    }
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "headline": "Box office: Sci-fi sequel dominates a crowded holiday weekend",
+      "source": "Variety",
+      "time": "2 hours ago",
+      "hue": 35
+    },
+    {
+      "id": "n2",
+      "headline": "Fan-favorite drama confirms its final season premiere date",
+      "source": "Deadline",
+      "time": "5 hours ago",
+      "hue": 215
+    },
+    {
+      "id": "n3",
+      "headline": "First look: the cast of the most anticipated limited series of the year",
+      "source": "THR",
+      "time": "9 hours ago",
+      "hue": 330
+    },
+    {
+      "id": "n4",
+      "headline": "Festival lineup announced with world premieres from award-winning directors",
+      "source": "IndieWire",
+      "time": "1 day ago",
+      "hue": 130
+    },
+    {
+      "id": "n5",
+      "headline": "Streaming charts: the shows everyone is binge-watching right now",
+      "source": "CineDB",
+      "time": "1 day ago",
+      "hue": 280
+    }
+  ]
+}

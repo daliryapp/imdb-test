@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-sans: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    --color-accent: #2dd4bf;
+    --color-page: #000000;
+    --color-nav: #121212;
+    --color-surface: #1a1a1a;
+    --color-surface-hover: #2a2a2a;
+    --color-link: #5799ef;
+    --color-muted: #ffffffb3;
+    --color-star: #fbbf24;
+    --color-footer: #121212;
+}
+
+@layer base {
+    body {
+        @apply bg-page font-sans text-white antialiased;
+    }
+    a {
+        @apply cursor-pointer;
+    }
+}
+
+@utility no-scrollbar {
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
